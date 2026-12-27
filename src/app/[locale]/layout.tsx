@@ -17,6 +17,8 @@ export const metadata: Metadata = {
   icons: { icon: [{ url: "/icon.svg", type: "image/svg+xml" }] },
 };
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return locales.filter((locale) => locale !== "en").map((locale) => ({ locale }));
 }

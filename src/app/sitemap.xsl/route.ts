@@ -45,6 +45,8 @@ const sitemapXsl = `<?xml version="1.0" encoding="UTF-8"?>
   </xsl:template>
 </xsl:stylesheet>`;
 
+export const dynamic = "force-static";
+
 export function GET() {
   return new Response(sitemapXsl, { headers: { "Content-Type": "application/xslt+xml; charset=utf-8", "Cache-Control": "public, max-age=3600, s-maxage=86400" } });
 }
